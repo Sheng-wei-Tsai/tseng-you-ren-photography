@@ -661,12 +661,12 @@ figure[tabindex]:focus-visible {
 }
 
 .info-logo {
-  height: 16px;
+  height: 18px;
   width: auto;
   display: block;
   margin-bottom: 1.05rem;
   color: var(--fg);
-  opacity: 0.78;
+  opacity: 0.82;
 }
 
 .info-heading {

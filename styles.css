@@ -115,7 +115,7 @@ figure[tabindex]:focus-visible {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 0.55rem;
+  gap: 0.65rem;
   font-family: var(--font-display);
   font-size: 0.82rem;
   font-weight: 600;
@@ -123,11 +123,18 @@ figure[tabindex]:focus-visible {
   white-space: nowrap;
 }
 
-.brand-mark {
-  width: 7px;
-  height: 7px;
-  background: var(--fg);
-  display: inline-block;
+.brand-logo {
+  height: 17px;
+  width: auto;
+  display: block;
+  flex-shrink: 0;
+  transition: transform 180ms var(--ease-out);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .brand:hover .brand-logo {
+    transform: translateX(2px);
+  }
 }
 
 .brand-sep,
@@ -651,6 +658,14 @@ figure[tabindex]:focus-visible {
   color: var(--fg-subtle);
 }
 
+.info-logo {
+  height: 30px;
+  width: auto;
+  display: block;
+  margin-bottom: 1.35rem;
+  color: var(--fg);
+}
+
 .info-heading {
   margin: 0;
   font-family: var(--font-display);
@@ -882,9 +897,12 @@ figure[tabindex]:focus-visible {
     gap: 0.5rem;
   }
   .brand {
-    font-size: 0.7rem;
-    letter-spacing: 0.08em;
+    font-size: 0.64rem;
+    letter-spacing: 0.05em;
     gap: 0.4rem;
+  }
+  .brand-logo {
+    height: 14px;
   }
   .brand-sep,
   .brand-zh {

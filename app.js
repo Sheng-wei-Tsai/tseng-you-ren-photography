@@ -40,6 +40,8 @@
     lbPrev: document.getElementById("lbPrev"),
     lbNext: document.getElementById("lbNext"),
     lbStage: document.getElementById("lbStage"),
+    leicaCursor: document.getElementById("leicaCursor"),
+    leicaTag: document.getElementById("leicaTag"),
   };
 
   let revealObserver = null;
@@ -321,9 +323,72 @@
     );
   }
 
+  /* ── Leica M Vintage Rangefinder Cursor (Fine Pointer Desktop Only) ────── */
+  function initLeicaCursor() {
+    if (!els.leicaCursor) return;
+    const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)");
+    if (!finePointer.matches) return;
+
+    document.documentElement.classList.add("has-leica-cursor");
+
+    let pulseTimer = null;
+
+    const updateMode = (target) => {
+      if (!target || !(target instanceof Element)) return;
+      if (target.closest(".work-card, .hero-plate")) {
+        els.leicaCursor.dataset.cursor = "photo";
+        if (els.leicaTag) els.leicaTag.textContent = "35MM · VIEW";
+      } else if (target.closest("a, button, [role='tab']")) {
+        els.leicaCursor.dataset.cursor = "action";
+      } else if (els.lightbox.classList.contains("is-open")) {
+        els.leicaCursor.dataset.cursor = "lightbox";
+      } else {
+        els.leicaCursor.dataset.cursor = "default";
+      }
+    };
+
+    document.addEventListener(
+      "pointermove",
+      (e) => {
+        if (e.pointerType !== "mouse" && e.pointerType !== "pen") return;
+        els.leicaCursor.style.transform = `translate3d(${e.clientX}px, ${e.clientY}px, 0)`;
+        if (!els.leicaCursor.classList.contains("is-visible")) {
+          els.leicaCursor.classList.add("is-visible");
+        }
+        updateMode(e.target);
+      },
+      { passive: true }
+    );
+
+    document.addEventListener("pointerdown", (e) => {
+      if (e.pointerType !== "mouse" && e.pointerType !== "pen") return;
+      els.leicaCursor.classList.add("is-shutter");
+      els.leicaCursor.classList.remove("is-pulse");
+      void els.leicaCursor.offsetWidth;
+      els.leicaCursor.classList.add("is-pulse");
+      clearTimeout(pulseTimer);
+      pulseTimer = setTimeout(() => {
+        els.leicaCursor.classList.remove("is-pulse");
+      }, 300);
+    });
+
+    document.addEventListener("pointerup", () => {
+      els.leicaCursor.classList.remove("is-shutter");
+    });
+
+    document.addEventListener("mouseleave", () => {
+      els.leicaCursor.classList.remove("is-visible", "is-shutter");
+    });
+
+    window.addEventListener("blur", () => {
+      els.leicaCursor.classList.remove("is-visible", "is-shutter");
+    });
+  }
+
   async function boot() {
     initTheme();
     initControls();
+    initLeicaCursor();
     try {
       const res = await fetch("data/works.json");
       const data = await res.json();

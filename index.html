@@ -297,6 +297,56 @@
       </div>
     </div>
 
+    <!-- Custom Leica M Vintage Rangefinder Cursor (Desktop Fine Pointer Only) -->
+    <div class="leica-cursor" id="leicaCursor" data-cursor="default" aria-hidden="true">
+      <div class="leica-frameline">
+        <span class="lf-corner lf-tl"></span>
+        <span class="lf-corner lf-tr"></span>
+        <span class="lf-corner lf-bl"></span>
+        <span class="lf-corner lf-br"></span>
+      </div>
+      <div class="leica-pulse"></div>
+      <svg
+        class="leica-svg"
+        viewBox="0 0 48 34"
+        width="44"
+        height="31"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <!-- Rewind crank & shutter speed dial -->
+        <rect x="6" y="4.5" width="7" height="3" rx="1" class="lc-chrome" />
+        <rect x="19" y="4" width="6.5" height="3.5" rx="0.8" class="lc-chrome" />
+        <!-- Mechanical shutter release button (animates on click) -->
+        <g class="lc-shutter-btn">
+          <rect x="35.5" y="2.8" width="5" height="2.2" rx="0.8" class="lc-chrome" />
+          <rect x="36.8" y="4.8" width="2.4" height="2.4" class="lc-chrome" />
+        </g>
+        <!-- Main body vulcanite leatherette -->
+        <rect x="3" y="7" width="42" height="24" rx="4.2" class="lc-body" />
+        <!-- Iconic Leica stepped silver/titanium top plate -->
+        <path
+          d="M3 11.2C3 8.88 4.88 7 7.2 7H40.8C43.12 7 45 8.88 45 11.2V14.5H3V11.2Z"
+          class="lc-topplate"
+        />
+        <!-- Classic M-series 3 rangefinder windows -->
+        <rect x="7.5" y="9.2" width="5.6" height="3.8" rx="0.7" class="lc-window" />
+        <rect x="15" y="9.8" width="3.8" height="2.6" rx="0.5" class="lc-window" />
+        <rect x="34.2" y="9.5" width="3.4" height="3.2" rx="0.6" class="lc-window" />
+        <!-- Iconic Leica Red Dot -->
+        <circle cx="11.2" cy="18.2" r="2.1" fill="#D61F26" />
+        <!-- Summilux 35mm concentric lens barrel centered at (24, 20) -->
+        <circle cx="24" cy="20" r="8.6" class="lc-lens-outer" />
+        <circle cx="24" cy="20" r="6.3" class="lc-lens-ring" />
+        <circle cx="24" cy="20" r="4.1" class="lc-lens-glass" />
+        <!-- Optical specular glint -->
+        <circle cx="22.1" cy="18.1" r="1.15" fill="rgba(255,255,255,0.72)" />
+        <!-- Exact optical axis focus dot (click hotspot) -->
+        <circle cx="24" cy="20" r="1.15" class="lc-axis-dot" />
+      </svg>
+      <span class="leica-tag" id="leicaTag">35MM · VIEW</span>
+    </div>
+
     <script src="app.js" defer></script>
   </body>
 </html>

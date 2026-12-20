@@ -124,16 +124,18 @@ figure[tabindex]:focus-visible {
 }
 
 .brand-logo {
-  height: 17px;
+  height: 11px;
   width: auto;
   display: block;
   flex-shrink: 0;
-  transition: transform 180ms var(--ease-out);
+  opacity: 0.88;
+  transition: transform 180ms var(--ease-out), opacity 180ms var(--ease-out);
 }
 
 @media (hover: hover) and (pointer: fine) {
   .brand:hover .brand-logo {
-    transform: translateX(2px);
+    opacity: 1;
+    transform: translateX(1.5px);
   }
 }
 
@@ -659,11 +661,12 @@ figure[tabindex]:focus-visible {
 }
 
 .info-logo {
-  height: 30px;
+  height: 16px;
   width: auto;
   display: block;
-  margin-bottom: 1.35rem;
+  margin-bottom: 1.05rem;
   color: var(--fg);
+  opacity: 0.78;
 }
 
 .info-heading {
@@ -902,7 +905,7 @@ figure[tabindex]:focus-visible {
     gap: 0.4rem;
   }
   .brand-logo {
-    height: 14px;
+    height: 9.5px;
   }
   .brand-sep,
   .brand-zh {

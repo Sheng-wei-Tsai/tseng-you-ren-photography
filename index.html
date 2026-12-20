@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="zh-Hant" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TSENG YOU REN 曾佑任 — Photography Archive</title>
+    <meta
+      name="description"
+      content="TSENG YOU REN (曾佑任) — Commercial Sports, Editorial & Monochrome Photography Portfolio."
+    />
+    <meta property="og:title" content="TSENG YOU REN 曾佑任 — Photography" />
+    <meta
+      property="og:description"
+      content="Selected commercial sports, editorial athlete studies, NIKE HBL documentary, and monochrome plates."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+TC:wght@300;400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Fixed Architectural Viewfinder Header -->
+    <header class="hud-header" id="hudHeader">
+      <div class="hud-inner">
+        <a href="#top" class="brand" aria-label="Tseng You Ren Home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-en">TSENG YOU REN</span>
+          <span class="brand-sep" aria-hidden="true">/</span>
+          <span class="brand-zh">曾佑任</span>
+        </a>
+
+        <div class="hud-telemetry" aria-live="polite">
+          <span class="telemetry-dot" aria-hidden="true"></span>
+          <span id="telemetryCounter">PLATE 01 / 40</span>
+        </div>
+
+        <nav class="hud-controls" aria-label="View controls">
+          <div class="segmented" role="group" aria-label="Layout mode">
+            <button
+              type="button"
+              class="seg-btn is-active"
+              data-view="editorial"
+              aria-pressed="true"
+            >
+              EDITORIAL
+            </button>
+            <button
+              type="button"
+              class="seg-btn"
+              data-view="index"
+              aria-pressed="false"
+            >
+              INDEX
+            </button>
+          </div>
+
+          <button
+            type="button"
+            class="icon-btn"
+            id="themeToggle"
+            aria-label="Toggle Light Gallery and Darkroom Black mode"
+            title="Switch Gallery White / Darkroom Black"
+          >
+            <span class="theme-label" id="themeLabel">DARKROOM</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Asymmetric Minimalist Hero -->
+      <section class="hero" aria-label="Introduction">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="meta-strip">
+              <span>ARCHIVE v26.04</span>
+              <span>·</span>
+              <span>TAIPEI / ASIA</span>
+              <span>·</span>
+              <span>40 SELECTED PLATES</span>
+            </div>
+
+            <h1 class="hero-title">
+              <span class="hero-kicker">PHOTOGRAPHY</span>
+              <span class="hero-name">TSENG YOU REN</span>
+              <span class="hero-name-zh">曾 佑 任</span>
+            </h1>
+
+            <p class="hero-statement">
+              商業運動、運動員肖像與場邊黑白紀實。<br />
+              在極致的速度與靜默之間，凝結肉體張力與光影秩序。
+            </p>
+
+            <div class="hero-actions">
+              <a href="#archive" class="btn-primary">
+                <span>VIEW ARCHIVE</span>
+                <span class="mono-arrow" aria-hidden="true">↓</span>
+              </a>
+              <a href="#info" class="btn-ghost">INFO &amp; COMMISSIONS</a>
+            </div>
+
+            <dl class="hero-specs">
+              <div>
+                <dt>FOCUS</dt>
+                <dd>Sports · Commercial · Monochrome</dd>
+              </div>
+              <div>
+                <dt>SELECTED CLIENTS</dt>
+                <dd>NIKE · NIKE HBL · ON · CTBC</dd>
+              </div>
+            </dl>
+          </div>
+
+          <figure class="hero-plate" id="heroPlate" tabindex="0" role="button" aria-label="Open featured photograph">
+            <span class="reticle r-tl" aria-hidden="true"></span>
+            <span class="reticle r-tr" aria-hidden="true"></span>
+            <span class="reticle r-bl" aria-hidden="true"></span>
+            <span class="reticle r-br" aria-hidden="true"></span>
+
+            <div class="hero-frame">
+              <img
+                id="heroImgLight"
+                class="hero-img hero-img-light"
+                src="assets/photos/full/tyr-01.webp"
+                alt="NIKE — JUST DO IT campaign photograph by Tseng You Ren"
+                fetchpriority="high"
+              />
+              <img
+                id="heroImgDark"
+                class="hero-img hero-img-dark"
+                src="assets/photos/full/tyr-40.webp"
+                alt="Tip-off in the dark — monochrome basketball photograph by Tseng You Ren"
+              />
+            </div>
+
+            <figcaption class="plate-meta">
+              <span id="heroFrameCode">TYR—001</span>
+              <span id="heroFrameTitle">NIKE — JUST DO IT</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Series Filter Bar -->
+      <section class="archive-section" id="archive" aria-label="Selected works">
+        <div class="filter-bar">
+          <div class="filter-inner">
+            <div class="filter-tabs" role="tablist" aria-label="Photography series">
+              <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-series="all">
+                <span class="tab-idx">00</span>
+                <span>ALL</span>
+                <span class="tab-count" data-count="all">40</span>
+              </button>
+              <button type="button" class="filter-tab" role="tab" aria-selected="false" data-series="campaign">
+                <span class="tab-idx">01</span>
+                <span>CAMPAIGN</span>
+                <span class="tab-count" data-count="campaign">10</span>
+              </button>
+              <button type="button" class="filter-tab" role="tab" aria-selected="false" data-series="athletes">
+                <span class="tab-idx">02</span>
+                <span>ATHLETES</span>
+                <span class="tab-count" data-count="athletes">10</span>
+              </button>
+              <button type="button" class="filter-tab" role="tab" aria-selected="false" data-series="courtside">
+                <span class="tab-idx">03</span>
+                <span>COURTSIDE</span>
+                <span class="tab-count" data-count="courtside">10</span>
+              </button>
+              <button type="button" class="filter-tab" role="tab" aria-selected="false" data-series="monochrome">
+                <span class="tab-idx">04</span>
+                <span>MONOCHROME</span>
+                <span class="tab-count" data-count="monochrome">10</span>
+              </button>
+            </div>
+
+            <div class="series-caption" id="seriesCaption">
+              40 selected plates spanning commercial campaigns, athlete portraits, HBL courtside, and monochrome studies.
+            </div>
+          </div>
+        </div>
+
+        <!-- Gallery Mount -->
+        <div class="gallery gallery--editorial" id="gallery" aria-live="polite"></div>
+      </section>
+
+      <!-- Minimalist Colophon & Commissions -->
+      <section class="info-section" id="info" aria-label="Information and Booking">
+        <div class="info-grid">
+          <div class="info-col">
+            <p class="section-label">01 / PRACTICE</p>
+            <h2 class="info-heading">TSENG YOU REN<br />曾佑任攝影</h2>
+          </div>
+
+          <div class="info-col">
+            <p class="section-label">02 / BIOGRAPHY</p>
+            <p class="info-body">
+              專注於商業運動廣告、運動員人物肖像與賽事紀實攝影。作品橫跨國際運動品牌形象（NIKE JUST DO IT、NIKE RUN 香港 2025、Optimum Nutrition）、電視廣告劇照側拍（中國信託）以及 HBL 場邊黑白紀實，善於以極簡構圖與強烈光影捕捉專注、爆發與靜默的臨界瞬間。
+            </p>
+          </div>
+
+          <div class="info-col">
+            <p class="section-label">03 / COMMISSIONS &amp; ARCHIVE</p>
+            <ul class="info-list">
+              <li>
+                <span class="info-key">BASE</span>
+                <span>Taipei, Taiwan · Available Worldwide</span>
+              </li>
+              <li>
+                <span class="info-key">REPRESENTATION</span>
+                <span>Commercial / Editorial / Sports Campaigns</span>
+              </li>
+              <li>
+                <span class="info-key">PORTFOLIO EDITION</span>
+                <span>v26.04 · 124-Page Full Deck Available on Request</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>© 2026 TSENG YOU REN 曾佑任. ALL RIGHTS RESERVED.</span>
+        <a href="#top" class="back-top">TOP ↑</a>
+      </div>
+    </footer>
+
+    <!-- Fullscreen Optical Lightbox -->
+    <div
+      class="lightbox"
+      id="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-hidden="true"
+      aria-label="Full-resolution photograph viewer"
+    >
+      <div class="lb-backdrop" id="lbBackdrop"></div>
+
+      <div class="lb-chrome">
+        <div class="lb-top">
+          <div class="lb-meta-left">
+            <span class="lb-code" id="lbCode">TYR—001</span>
+            <span class="lb-series" id="lbSeries">CAMPAIGN</span>
+          </div>
+          <div class="lb-counter" id="lbCounter">01 / 40</div>
+          <button type="button" class="lb-btn" id="lbClose" aria-label="Close viewer (Escape)">
+            ESC ×
+          </button>
+        </div>
+
+        <div class="lb-stage" id="lbStage">
+          <button type="button" class="lb-nav lb-prev" id="lbPrev" aria-label="Previous photograph">
+            ←
+          </button>
+
+          <figure class="lb-figure">
+            <img id="lbImg" src="" alt="" />
+          </figure>
+
+          <button type="button" class="lb-nav lb-next" id="lbNext" aria-label="Next photograph">
+            →
+          </button>
+        </div>
+
+        <div class="lb-bottom">
+          <div class="lb-titles">
+            <span class="lb-title-en" id="lbTitleEn"></span>
+            <span class="lb-title-zh" id="lbTitleZh"></span>
+          </div>
+          <div class="lb-dims" id="lbDims"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>

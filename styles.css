@@ -993,12 +993,12 @@ figure[tabindex]:focus-visible {
   /* Center the Summilux lens optical axis (24, 20 in 48x34 viewBox => 50%, 58.8%) directly on pointer */
   .leica-svg {
     position: absolute;
-    left: -22px;
-    top: -18.2px;
+    left: -14px;
+    top: -11.8px;
     overflow: visible;
-    filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.28));
+    filter: drop-shadow(0 1.5px 4px rgba(0, 0, 0, 0.28));
     transition: transform 180ms var(--ease-out), filter 180ms var(--ease-out);
-    transform-origin: 22px 18.2px;
+    transform-origin: 14px 11.8px;
   }
 
   /* Classic Silver Chrome & Black Vulcanite Leica M6 palette (Light Gallery) */
@@ -1080,10 +1080,10 @@ figure[tabindex]:focus-visible {
   /* Optical 35mm Bright-Line Viewfinder Brackets (expand on photo/action hover) */
   .leica-frameline {
     position: absolute;
-    left: -34px;
-    top: -25px;
-    width: 68px;
-    height: 50px;
+    left: -23px;
+    top: -17px;
+    width: 46px;
+    height: 34px;
     opacity: 0;
     transform: scale(0.76);
     transition: opacity 200ms var(--ease-out), transform 220ms var(--ease-out),
@@ -1093,30 +1093,30 @@ figure[tabindex]:focus-visible {
 
   .lf-corner {
     position: absolute;
-    width: 9px;
-    height: 9px;
+    width: 6px;
+    height: 6px;
     border-color: var(--fg);
     border-style: solid;
     border-width: 0;
   }
 
-  .lf-tl { top: 0; left: 0; border-top-width: 1.5px; border-left-width: 1.5px; }
-  .lf-tr { top: 0; right: 0; border-top-width: 1.5px; border-right-width: 1.5px; }
-  .lf-bl { bottom: 0; left: 0; border-bottom-width: 1.5px; border-left-width: 1.5px; }
-  .lf-br { bottom: 0; right: 0; border-bottom-width: 1.5px; border-right-width: 1.5px; }
+  .lf-tl { top: 0; left: 0; border-top-width: 1.25px; border-left-width: 1.25px; }
+  .lf-tr { top: 0; right: 0; border-top-width: 1.25px; border-right-width: 1.25px; }
+  .lf-bl { bottom: 0; left: 0; border-bottom-width: 1.25px; border-left-width: 1.25px; }
+  .lf-br { bottom: 0; right: 0; border-bottom-width: 1.25px; border-right-width: 1.25px; }
 
   /* Micro optical readout tag */
   .leica-tag {
     position: absolute;
     left: 50%;
-    top: 29px;
+    top: 21px;
     transform: translateX(-50%) translateY(-4px);
     font-family: var(--font-mono);
-    font-size: 9px;
+    font-size: 8px;
     font-weight: 500;
-    letter-spacing: 0.16em;
+    letter-spacing: 0.14em;
     white-space: nowrap;
-    padding: 2px 6px;
+    padding: 1.5px 5px;
     background: var(--invert-bg);
     color: var(--invert-fg);
     opacity: 0;
@@ -1149,10 +1149,10 @@ figure[tabindex]:focus-visible {
   }
 
   .leica-cursor[data-cursor="action"] .leica-frameline {
-    left: -26px;
-    top: -19px;
-    width: 52px;
-    height: 38px;
+    left: -18px;
+    top: -13px;
+    width: 36px;
+    height: 26px;
     opacity: 0.72;
     transform: scale(1);
   }
@@ -1177,12 +1177,12 @@ figure[tabindex]:focus-visible {
 
   .leica-pulse {
     position: absolute;
-    left: -14px;
-    top: -14px;
-    width: 28px;
-    height: 28px;
+    left: -10px;
+    top: -10px;
+    width: 20px;
+    height: 20px;
     border-radius: 50%;
-    border: 1.5px solid #d61f26;
+    border: 1.25px solid #d61f26;
     opacity: 0;
     transform: scale(0.4);
   }
